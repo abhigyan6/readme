@@ -84,7 +84,7 @@ Interested in collaborating on **UX, product design, interfaces, or practical we
 ## Latest programming note
 
 <!-- DAILY-NOTES:START -->
-### December 7, 2026 · Use BigInt for exact large integers
+### December 9, 2026 · Use BigInt for exact large integers
 
 JavaScript `Number` cannot represent every integer exactly beyond its safe range. Use `BigInt` for integer arithmetic that must stay exact, writing an `n` after integer literals.
 
